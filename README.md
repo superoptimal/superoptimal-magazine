@@ -1,3 +1,3 @@
 # Superoptimal Magazine
 
-Sponsor prospectus for Superoptimal Magazine: https://philbertchristian.github.io/superoptimal-magazine/
+Sponsor prospectus for Superoptimal Magazine: https://superoptimal.github.io/superoptimal-magazine/
